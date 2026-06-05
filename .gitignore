@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables (contains secrets)
+.env
+
+# Celery runtime artifacts
+celerybeat-schedule
+celerybeat-schedule.db
+celerybeat.pid
+
+# Python virtual environments
+venv/
+.venv/
+
+# Docker volumes
+pgdata/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+*.egg-info/

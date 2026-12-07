@@ -60,7 +60,7 @@ graph TD
 ### 1. Clone and Configure
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AlertForge.git
+git clone [https://github.com/sparshhbuilds/AlertForge.git](https://github.com/sparshhbuilds/Alertforge--Event-based-backend-alerting-service..git)
 cd AlertForge
 cp .env.example .env
 ```
